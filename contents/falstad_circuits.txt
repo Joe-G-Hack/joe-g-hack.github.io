@@ -62,3 +62,9 @@ contents/audio_amplifier.png
 Label: 7 segment display
 
 contents/7-segment-display.png
+
+
+
+Label: 2 player quiz button
+
+contents/2-player-quiz-button.png

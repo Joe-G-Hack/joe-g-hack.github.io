@@ -68,3 +68,9 @@ contents/7-segment-display.png
 Label: 2 player quiz button
 
 contents/2-player-quiz-button.png
+
+
+
+Label: door lock
+
+contents/door-lock.png

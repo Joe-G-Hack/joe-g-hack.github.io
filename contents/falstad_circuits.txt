@@ -74,3 +74,9 @@ contents/2-player-quiz-button.png
 Label: door lock
 
 contents/door-lock.png
+
+
+
+Label: dancing led
+
+contents/dancing-led.png

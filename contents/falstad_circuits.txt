@@ -80,3 +80,9 @@ contents/door-lock.png
 Label: dancing led
 
 contents/dancing-led.png
+
+
+
+Label: latch switch(custome)
+
+contents/latch_switch_c

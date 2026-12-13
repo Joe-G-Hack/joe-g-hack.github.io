@@ -85,4 +85,4 @@ contents/dancing-led.png
 
 Label: latch switch(custome)
 
-contents/latch_switch_c
+contents/latch_switch_c.png
